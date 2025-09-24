@@ -1,0 +1,10 @@
+langchain
+langgraph
+tavily-python
+fastapi
+uvicorn
+python-dotenv
+pydantic
+redis    # for short-term memory / queue
+# weaviate-client / pinecone-client / chromadb
+celery   # or rq/arq for workers
